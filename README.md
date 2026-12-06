@@ -47,6 +47,17 @@ A high-level view of business performance through key performance indicators and
 
 📷 **Dashboard Preview**
 
+## 📊 Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](Dashboard_Screenshots/Executive%20Overview.png)
+
+### 2. Supply Chain & Delivery Analysis
+![Supply Chain & Delivery Analysis](Dashboard_Screenshots/Supply%20Chain%20%26%20Delivery%20Analysis.png)
+
+### 3. Profitability & Business Insights
+![Profitability & Business Insights](Dashboard_Screenshots/Profitability%20%26%20Business%20Insights.png)
+
 
 
 ---
