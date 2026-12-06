@@ -1,137 +1,156 @@
-# Supply Chain Intelligence & Performance Analytics
+# 🚚 Supply Chain Intelligence & Performance Analytics
 
-An interactive Tableau project focused on analyzing supply chain operations, sales performance, profitability, and delivery efficiency using the DataCo Supply Chain dataset.
+\<p align="center">   An interactive Tableau project analyzing sales performance, supply chain operations, delivery efficiency, and business profitability. \</p>
 
-## Project Overview
+\<p align="center">   \<img src="[https://img.shields.io/badge/Tool-Tableau-blue?style=for-the-badge&logo=tableau](https://img.shields.io/badge/Tool-Tableau-blue?style=for-the-badge\&logo=tableau)" />   \<img src="[https://img.shields.io/badge/Data%20Preparation-Excel-green?style=for-the-badge&logo=microsoftexcel](https://img.shields.io/badge/Data%20Preparation-Excel-green?style=for-the-badge\&logo=microsoftexcel)" />   \<img src="[https://img.shields.io/badge/Project-Completed-success?style=for-the-badge](https://img.shields.io/badge/Project-Completed-success?style=for-the-badge)" /> \</p>
 
-The goal of this project is to transform raw supply chain data into meaningful business insights through interactive dashboards. The analysis focuses on understanding business performance, identifying delivery risks, evaluating shipping efficiency, and examining product and customer profitability.
+---
 
-## Tools & Technologies
+## 📌 Project Overview
 
-- **Tableau:** Data visualization, calculated fields, interactive dashboards, and business analysis
-- **Microsoft Excel:** Data cleaning and preparation
+This project focuses on transforming raw supply chain data into meaningful business insights using **Tableau**.
 
-## Dataset Overview
+The objective is to analyze overall business performance, understand delivery efficiency, identify profitability patterns, and highlight areas that may require business improvement.
+
+The project consists of three interactive dashboards, each designed to answer different business questions.
+
+## 🛠️ Tools & Technologies
+
+- **Tableau Desktop** – Data visualization, calculated fields, KPI development, and interactive dashboards.
+- **Microsoft Excel** – Data cleaning and preparation.
+
+## 📊 Dataset Overview
 
 - **Dataset:** DataCo Supply Chain Dataset
-- **Records:** 180,519
-- **Fields:** 53
+- **Total Records:** 180,519
+- **Total Fields:** 53
 - **Unique Orders:** 65,752
-- **Business Areas:** Sales, products, customers, shipping, delivery, and profitability
 
-The dataset contains order-level and order-item-level information, including sales, profit, discounts, shipping modes, delivery performance, markets, regions, and customer segments.
+The dataset includes information about orders, products, sales, discounts, profit, customers, shipping, delivery performance, markets, and regions.
 
-## Project Dashboards
+---
 
-### 1. Executive Overview
+## 🖥️ Dashboard Previews
 
-Provides a high-level view of overall business performance.
+### 1️⃣ Executive Overview
 
-**Key KPIs:**
-- Total Sales: $36.78M
-- Total Profit: $3.97M
-- Total Orders: 65,752
-- Average Order Value: $559.40
-- Profit Margin
+A high-level view of business performance through key performance indicators and sales analysis.
 
-**Analysis:**
-- Monthly sales and profit trends
-- Sales performance by product category
-- Delivery status distribution
-- Sales contribution by market
-- Sales performance by region
+**Key KPIs**
 
-### 2. Supply Chain & Delivery Performance Analysis
+- Total Sales: **$36.78M**
+- Total Profit: **$3.97M**
+- Total Orders: **65,752**
+- Average Order Value: **$559.40**
+- Profit Margin: **Approximately 10.79%**
 
-Focuses on shipping efficiency and delivery performance.
+**Key Analysis**
 
-**Key KPIs:**
-- Late Delivery Risk: 54.83%
-- Average Actual Shipping Days: 3.50
-- Average Scheduled Shipping Days: 2.93
-- Average Shipping Delay: 0.57 days
+- Monthly Sales & Profit Trends
+- Sales by Product Category
+- Delivery Status Distribution
+- Sales Contribution by Market
+- Sales by Region
 
-**Analysis:**
-- Late-delivery risk across markets
-- Actual versus scheduled shipping days by shipping mode
-- Late-delivery risk by customer segment
-- Shipping delay across regions
-- Late-delivery risk across shipping modes
+📷 **Dashboard Preview**
 
-**Key Observation:**
 
-Second Class shipping showed the largest average difference between actual and scheduled shipping days, approximately 1.99 days.
 
-*Note: Late Delivery Risk is based on the dataset's Late_delivery_risk indicator. It represents orders flagged for delivery risk and should not be interpreted as the percentage of orders confirmed to have arrived late.*
+---
 
-### 3. Profitability & Business Insights
+### 2️⃣ Supply Chain & Delivery Performance Analysis
 
-Examines where the business generates profit and where potential profit leakage exists.
+Focuses on shipping efficiency, delivery risk, and operational performance.
 
-**Analysis:**
-- Profit by product category
-- Relationship between discount rates and profit per order item
-- Top 10 loss-making products
-- Profit margin by customer segment
+**Key KPIs**
 
-**Business Questions:**
-- Which product categories contribute the most profit?
-- How are discount rates associated with item profitability?
+- Late Delivery Risk: **54.83%**
+- Average Actual Shipping Days: **3.50 days**
+- Average Scheduled Shipping Days: **2.93 days**
+- Average Shipping Delay: **0.57 days**
+
+**Key Analysis**
+
+- Late Delivery Risk by Market
+- Actual vs. Scheduled Shipping Days by Mode
+- Late Delivery Risk by Customer Segment
+- Shipping Delay by Region
+- Late Delivery Risk by Shipping Mode
+
+💡 **Key Observation**
+
+Second Class shipping has the largest average difference between actual and scheduled shipping days, approximately **1.99 days**.
+
+*Note: Late Delivery Risk is based on the dataset's risk indicator. It does not represent the percentage of orders confirmed to have arrived late.*
+
+📷 **Dashboard Preview**
+
+
+
+---
+
+### 3️⃣ Profitability & Business Insights
+
+Examines product profitability, discount patterns, loss-making products, and customer segment performance.
+
+**Key Analysis**
+
+- Profit by Product Category
+- Discount Rate vs. Profit per Order Item
+- Top 10 Loss-Making Products
+- Profit Margin by Customer Segment
+
+💡 **Business Questions Explored**
+
+- Which product categories generate the strongest profit?
+- How are discount rates associated with profitability?
 - Which products have the lowest profit?
-- Which customer segments generate stronger profit margins?
+- How does profit margin differ across customer segments?
 
-## Key Business Metrics
+📷 **Dashboard Preview**
 
-| Metric | Value |
-|---|---:|
-| Total Sales | $36.78M |
-| Total Profit | $3.97M |
-| Total Orders | 65,752 |
-| Average Order Value | $559.40 |
-| Profit Margin | Approximately 10.79% |
-| Late Delivery Risk | 54.83% |
 
-## Interactive Features
 
-The dashboards include filters to explore business performance across relevant dimensions, such as:
+---
 
-- Order Date
-- Market
-- Region
-- Product Category
-- Shipping Mode
-- Customer Segment
-- Delivery Status
+## 🔍 Analytical Approach
 
-Filters are configured to interact with relevant dashboard worksheets.
+1. **Data Preparation:** Cleaned and prepared the dataset using Excel.
+2. **Data Understanding:** Explored the dataset structure, fields, and order-level versus order-item-level records.
+3. **Calculated Fields:** Developed metrics for sales, profit, order counts, profit margins, shipping delays, and delivery risk.
+4. **Data Visualization:** Built individual worksheets and three interactive dashboards in Tableau.
+5. **Business Analysis:** Examined performance trends and identified areas for further investigation.
 
-## Analytical Approach
-
-1. **Data Preparation:** Cleaned and prepared the dataset for analysis.
-2. **Data Understanding:** Reviewed data structure, field types, and order-level versus order-item-level records.
-3. **Calculated Fields:** Created business metrics for sales, profit, order counts, profit margins, shipping delays, and delivery risk.
-4. **Data Visualization:** Developed interactive Tableau worksheets and dashboards.
-5. **Business Analysis:** Used visual findings to identify performance patterns and areas requiring further investigation.
-
-## Repository Contents
-
-- `Supply_Chain_Analytics.twbx` – Tableau packaged workbook containing the project dashboards and supporting data.
-
-## Skills Demonstrated
+## 🎯 Skills Demonstrated
 
 - Tableau Desktop
-- Data Cleaning and Preparation
+- Data Cleaning & Preparation
 - Data Visualization
 - Calculated Fields
 - KPI Development
-- Dashboard Design
-- Trend Analysis
-- Profitability Analysis
+- Interactive Dashboard Design
+- Sales & Profitability Analysis
 - Supply Chain Analytics
+- Delivery Performance Analysis
 - Business Insights
 
-## Project Outcome
+## 📁 Repository Structure
 
-Developed a three-dashboard Tableau analytics solution covering executive performance monitoring, supply chain and delivery performance, and profitability analysis.
+```text
+supply-chain-intelligence-analytics/
+│
+├── Dashboard_Screenshots/
+│   ├── 01_Executive_Overview.png
+│   ├── 02_Supply_Chain_Delivery_Analysis.png
+│   └── 03_Profitability_Business_Insights.png
+│
+├── Supply_Chain_Intelligence_Analytics.twbx
+│
+└── README.md
+```
 
-The project demonstrates how interactive business intelligence dashboards can help stakeholders monitor key metrics, investigate operational patterns, and identify areas for further business improvement.
+## 🏁 Project Outcome
+
+Developed a three-dashboard Tableau solution to monitor business performance, analyze delivery operations, and investigate product and customer profitability.
+
+The project demonstrates the use of data visualization and business intelligence to turn supply chain data into actionable areas for business investigation.
