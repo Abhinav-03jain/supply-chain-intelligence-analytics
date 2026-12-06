@@ -45,7 +45,7 @@ A high-level view of business performance through key performance indicators and
 - Sales Contribution by Market
 - Sales by Region
 
-📷 **Dashboard Preview**
+
 
 ## 📊 Dashboard Preview
 
@@ -86,9 +86,7 @@ Focuses on shipping efficiency, delivery risk, and operational performance.
 
 Second Class shipping has the largest average difference between actual and scheduled shipping days, approximately **1.99 days**.
 
-*Note: Late Delivery Risk is based on the dataset's risk indicator. It does not represent the percentage of orders confirmed to have arrived late.*
-
-📷 **Dashboard Preview**
+*Note: Late Delivery Risk is based on the dataset's risk indicator. It does not represent the percentage of orders confirmed to have arrived late.
 
 
 
@@ -114,14 +112,7 @@ Examines product profitability, discount patterns, loss-making products, and cus
 
 📷 **Dashboard Preview**
 
-### 1. Executive Overview
-![Executive Overview](images/Executive%20Overview.png)
 
-### 2. Supply Chain & Delivery Analysis
-![Supply Chain & Delivery Analysis](images/Supply%20Chain%20%26%20Delivery%20Analysis.png)
-
-### 3. Profitability & Business Insights
-![Profitability & Business Insights](images/Profitability%20%26%20Business%20Insights.png)
 
 
 ---
