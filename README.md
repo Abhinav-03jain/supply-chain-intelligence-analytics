@@ -1,11 +1,4 @@
 # 🚚 Supply Chain Intelligence & Performance Analytics
-
-\<p align="center">   An interactive Tableau project analyzing sales performance, supply chain operations, delivery efficiency, and business profitability. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Tool-Tableau-blue?style=for-the-badge&logo=tableau](https://img.shields.io/badge/Tool-Tableau-blue?style=for-the-badge\&logo=tableau)" />   \<img src="[https://img.shields.io/badge/Data%20Preparation-Excel-green?style=for-the-badge&logo=microsoftexcel](https://img.shields.io/badge/Data%20Preparation-Excel-green?style=for-the-badge\&logo=microsoftexcel)" />   \<img src="[https://img.shields.io/badge/Project-Completed-success?style=for-the-badge](https://img.shields.io/badge/Project-Completed-success?style=for-the-badge)" /> \</p>
-
----
-
 ## 📌 Project Overview
 
 This project focuses on transforming raw supply chain data into meaningful business insights using **Tableau**.
@@ -109,6 +102,14 @@ Examines product profitability, discount patterns, loss-making products, and cus
 
 📷 **Dashboard Preview**
 
+### 1. Executive Overview
+![Executive Overview](images/Executive%20Overview.png)
+
+### 2. Supply Chain & Delivery Analysis
+![Supply Chain & Delivery Analysis](images/Supply%20Chain%20%26%20Delivery%20Analysis.png)
+
+### 3. Profitability & Business Insights
+![Profitability & Business Insights](images/Profitability%20%26%20Business%20Insights.png)
 
 
 ---
