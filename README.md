@@ -89,9 +89,8 @@ Examines product profitability, discount patterns, loss-making products, and cus
 ![Supply Chain & Delivery Analysis](Dashboard_Screenshots/Supply%20Chain%20%26%20Delivery%20Analysis.png)
 
 ### 3. Profitability & Business Insights
-### 3. Profitability & Business Insights
 
-![Profitability & Business Insights](https://github.com/Abhinav-03jain/supply-chain-intelligence-analytics/raw/main/Dashboard_Images/Profitability%20%26%20Business%20Insights.png)
+![Profitability & Business Insights](Dashboard_Images/Profitability%20%26%20Business%20Insights.png)
 
 
 💡 **Business Questions Explored**
