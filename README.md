@@ -21,10 +21,6 @@ The project consists of three interactive dashboards, each designed to answer di
 
 The dataset includes information about orders, products, sales, discounts, profit, customers, shipping, delivery performance, markets, and regions.
 
----
-
-## 🖥️ Dashboard Previews
-
 ### 1️⃣ Executive Overview
 
 A high-level view of business performance through key performance indicators and sales analysis.
@@ -45,23 +41,6 @@ A high-level view of business performance through key performance indicators and
 - Sales Contribution by Market
 - Sales by Region
 
-
-
-## 📊 Dashboard Preview
-
-### 1. Executive Overview
-![Executive Overview](Dashboard_Screenshots/Executive%20Overview..png)
-
-
-### 2. Supply Chain & Delivery Analysis
-![Supply Chain & Delivery Analysis](Dashboard_Screenshots/Supply%20Chain%20%26%20Delivery%20Analysis.png)
-
-### 3. Profitability & Business Insights
-![Profitability & Business Insights](Dashboard_Screenshots/Profitability%20%26%20Business%20Insights.png)
-
-
-
----
 
 ### 2️⃣ Supply Chain & Delivery Performance Analysis
 
@@ -89,9 +68,6 @@ Second Class shipping has the largest average difference between actual and sche
 *Note: Late Delivery Risk is based on the dataset's risk indicator. It does not represent the percentage of orders confirmed to have arrived late.
 
 
-
----
-
 ### 3️⃣ Profitability & Business Insights
 
 Examines product profitability, discount patterns, loss-making products, and customer segment performance.
@@ -103,6 +79,19 @@ Examines product profitability, discount patterns, loss-making products, and cus
 - Top 10 Loss-Making Products
 - Profit Margin by Customer Segment
 
+- ## 📊 Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](Dashboard_Screenshots/Executive%20Overview..png)
+
+
+### 2. Supply Chain & Delivery Analysis
+![Supply Chain & Delivery Analysis](Dashboard_Screenshots/Supply%20Chain%20%26%20Delivery%20Analysis.png)
+
+### 3. Profitability & Business Insights
+![Profitability & Business Insights](Dashboard_Images/Profitability%20%26%20Business%20Insights.png)
+
+
 💡 **Business Questions Explored**
 
 - Which product categories generate the strongest profit?
@@ -110,12 +99,6 @@ Examines product profitability, discount patterns, loss-making products, and cus
 - Which products have the lowest profit?
 - How does profit margin differ across customer segments?
 
-📷 **Dashboard Preview**
-
-
-
-
----
 
 ## 🔍 Analytical Approach
 
