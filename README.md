@@ -90,7 +90,9 @@ Examines product profitability, discount patterns, loss-making products, and cus
 
 ### 3. Profitability & Business Insights
 
-![Profitability & Business Insights](./Dashboard_Screenshots/03_Profitability_Business_Insights.png)
+### 3. Profitability & Business Insights
+
+![Profitability & Business Insights](Dashboard_Screenshots/Profitability%20%26%20Business%20Insights..png)
 
 
 💡 **Business Questions Explored**
