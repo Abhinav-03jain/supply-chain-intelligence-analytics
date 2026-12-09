@@ -86,9 +86,9 @@ Examines product profitability, discount patterns, loss-making products, and cus
 
 
 ### 2. Supply Chain & Delivery Analysis
-![Supply Chain & Delivery Analysis](Dashboard_Screenshots/Supply%20Chain%20%26%20Delivery%20Analysis.png)
+![Supply Chain & Delivery Analysis](Dashboard_Screenshots/Supply%20Chain%20%26%20Delivery%20Analysis..png)
 
-### 3. Profitability & Business Insights
+
 
 ### 3. Profitability & Business Insights
 
